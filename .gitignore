@@ -1,0 +1,10 @@
+# Only these public website files may ever be committed. Everything else is ignored.
+/*
+!/.gitignore
+!/.nojekyll
+!/README.md
+!/CHANGELOG.md
+!/dist/
+/dist/*
+!/dist/tpc.css
+!/dist/tpc.js
